@@ -82,15 +82,12 @@
   .v-glass{position:relative;width:74px;height:42px;border-radius:9px;overflow:hidden;background:linear-gradient(135deg,#F1B392,#FF7024 55%,#ADB9FF)}
   .v-glass:after{content:"";position:absolute;inset:7px 9px;border:1px solid rgba(255,255,255,.7);border-radius:7px;background:rgba(255,255,255,.42);backdrop-filter:blur(5px)}
   .mp{color:var(--sub);font-size:13.5px;max-width:420px}
-  .flow-note{display:grid;grid-template-columns:150px 1fr;gap:24px;border-top:1px solid var(--line);padding-top:24px;margin-top:34px}
-  .flow-note .mh{margin:0}
-  .flow-note p{color:var(--sub);font-size:13.5px;line-height:1.75;max-width:var(--tcol)}
   .entry-proof{display:grid;grid-template-columns:minmax(260px,.9fr) 1fr;gap:20px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--panel);margin-bottom:22px}
   .entry-proof img{width:100%;display:block;border-radius:8px;border:1px solid var(--line)}
   .entry-proof .step,.stepcap{font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--sub);margin-bottom:7px}
   .entry-proof p{font-size:13.5px;color:var(--ink);line-height:1.65}
   .stepcap{margin:2px 0 10px}
-  @media(max-width:640px){.motif{grid-template-columns:1fr;gap:36px}.entry-proof,.flow-note{grid-template-columns:1fr}.motiflist{grid-template-columns:1fr 1fr}}
+  @media(max-width:640px){.motif{grid-template-columns:1fr;gap:36px}.entry-proof{grid-template-columns:1fr}.motiflist{grid-template-columns:1fr 1fr}}
 
   .essay .eb{padding:30px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:130px 1fr;gap:26px}
   .essay .eb:first-child{border-top:0}
@@ -140,10 +137,6 @@
         <div class="desc"><p>메인 갤러리에서 사진 한 장을 선택하면 상세 화면이 열린다. 갤러리가 여러 사진의 관계를 보며 분류하는 공간이라면, 상세 화면은 손의 속도를 늦추고 한 장면과 그때의 생각에 오래 머무는 공간이다. 이 서비스가 저장보다 몰입을 목적으로 한다는 점이 가장 직접적으로 드러나는 핵심 화면이다.</p><p>배경에는 선택한 사진에서 추출한 고유한 색을 그라데이션 블러로 넓게 투사했다. 사진의 색이 프레임 밖까지 이어지는 것처럼 만들어, 사용자가 이미지를 화면 위의 한 장으로 보기보다 촬영했던 순간의 공기 안에 들어간 듯 느끼게 하기 위해서다. 제목, 날짜, 시간, 장소와 긴 메모는 반투명 글래스 패널 안에 배치했다. 패널의 투명도와 텍스트의 무게를 낮춰 배경의 색과 빛은 남기면서도 필요한 정보는 한눈에 읽히게 했다. 글래스 패널은 분위기와 가독성 가운데 하나를 포기한 타협이 아니라, 두 요소를 같은 경험 안에 공존시키는 장치다.</p><p>오른쪽 아래의 Original / Pixel 버튼을 누르면 같은 사진이 낮은 해상도의 픽셀 이미지로 바뀐다. 이는 단순히 효과를 추가하는 기능이 아니다. 디지털 사진의 해상도를 의도적으로 크게 낮추면 익숙한 대상이 구체적인 사물보다 색과 점의 관계로 다시 보인다. ‘자세히 볼수록 더 잘 볼 수 있다’는 익숙한 방향을 뒤집어, 적은 정보만 남은 이미지에서도 새로운 조형과 또 하나의 작품을 발견하는 즐거움을 주고자 했다. 좌우 화살표로 다음 사진을 넘길 수 있지만, 상세 화면 안에서는 분류 기능을 덜어내 감상에만 집중하도록 했다.</p></div>
         <div class="shot"><div class="frame"><img src="assets/det_c_orig.jpg" alt="사진 상세 Original"></div></div>
         <div class="shot"><div class="frame"><img src="assets/det_c_pix.jpg" alt="사진 상세 Pixel"></div></div>
-        <div class="flow-note">
-          <div class="mh">화면 사이 흐름에서 남은 과제</div>
-          <p>이번 제출물은 주요 화면과 상태를 정적으로 설계했기 때문에, 거의 흰색에 가까운 갤러리에서 사진의 색이 화면을 가득 채우는 상세 화면으로 어떻게 자연스럽게 이어질지는 아직 검증하지 못했다. 두 화면을 단순히 잘라 전환하면 사용자가 한 장면에 들어가는 감각이 끊기고, 반대로 움직임을 화려하게 만들면 디자인이 사진보다 앞설 수 있다. 추후에는 갤러리에서 선택한 사진이 같은 공간적 기준점을 유지한 채 확대되고, 사진에서 추출한 색이 배경으로 천천히 번진 뒤 정보 패널이 마지막에 가볍게 자리 잡는 흐름을 설계해 정적인 화면에서 만든 몰입이 화면 사이에서도 이어지는지 확인하고 싶다.</p>
-        </div>
       </section>
 
       <section class="block">
